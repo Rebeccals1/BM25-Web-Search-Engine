@@ -87,6 +87,7 @@ The work spans from ethical web crawlers to retrieval systems using **BM25**, **
 git clone https://github.com/yourusername/cs4250-websearch.git
 cd cs4250-websearch
 pip install -r requirements.txt
+```
 
 ## License
 For academic use in CS 4250 – Web Search & Recommender Systems.
