@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>BM25 Search Assignment</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+  <h1>Improved Retrieval Model: BM25</h1>
+
+  <form method="get" action="/">
+    <input type="text" name="q" placeholder="Enter your search query..." value="{{ query or '' }}" required />
+    <input type="submit" value="Search" />
+  </form>
+
+  {% if query %}
+    <h2>Results for: "{{ query }}"</h2>
+
+    {% if results %}
+      <p>Showing {{ results|length }} of {{ total_matches }} results (Page {{ page }})</p>
+
+      {% for result in results %}
+        <div class="result">
+          <strong><a href="{{ result.url }}" target="_blank">{{ result.title }}</a></strong>
+          <div class="score">⭐ BM25 Score: {{ result.score }}</div>
+          <p>{{ result.context_snippet | safe }}</p>
+        </div>
+      {% endfor %}
+
+      <div class="pagination">
+        {% if page > 1 %}
+          <a href="{{ url_for('home', q=query, page=page-1) }}">Previous</a>
+        {% endif %}
+        {% if (page * per_page) < total_matches %}
+          <a href="{{ url_for('home', q=query, page=page+1) }}">Next</a>
+        {% endif %}
+      </div>
+
+    {% else %}
+      <p>No results found for "{{ query }}".</p>
+    {% endif %}
+  {% endif %}
+
+</body>
+</html>

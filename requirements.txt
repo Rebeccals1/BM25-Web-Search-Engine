@@ -1,0 +1,9 @@
+beautifulsoup4
+lingua-language-detector
+requests
+pandas
+langdetect
+langcodes
+pandas
+nltk
+flask
