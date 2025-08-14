@@ -38,12 +38,12 @@ The work spans from ethical web crawlers to retrieval systems using **BM25**, **
 ## 📝 Assignment 2
 
 ### **Crawling & Indexing**  
-**Contributor:** Entire Team  
+**Contributor:** Jonah Lysne  
 - Refactored crawler, collected **500 Wikipedia pages**  
 - Built inverted index (JSON) from stemmed tokens  
 
 ### **Simple Retrieval**  
-**Contributor:** Entire Team  
+**Contributor:** Iker Goni  
 - CLI boolean retrieval (**AND** queries) using inverted index  
 
 ### **BM25 Search Engine**  
