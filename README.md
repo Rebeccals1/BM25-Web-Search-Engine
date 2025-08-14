@@ -63,22 +63,23 @@ The work spans from ethical web crawlers to retrieval systems using **BM25**, **
 ---
 
 ## 📂 Project Structure
-#### .
-#### ├── assignment1/
-#### │ ├── crawler/
-#### │ ├── tokenizer/
-#### │ ├── stemmer/
-#### │ ├── analysis/
-#### │ └── data/
-#### ├── assignment2/
-#### │ ├── crawler_indexer/
-#### │ ├── retrieval/
-#### │ ├── bm25_flask/
-#### │ ├── pagerank/
-#### │ └── combined/
-#### ├── requirements.txt
-#### └── README.md
-
+```
+.
+├── assignment1/
+│ ├── crawler/
+│ ├── tokenizer/
+│ ├── stemmer/
+│ ├── analysis/
+│ └── data/
+├── assignment2/
+│ ├── crawler_indexer/
+│ ├── retrieval/
+│ ├── bm25_flask/
+│ ├── pagerank/
+│ └── combined/
+├── requirements.txt
+└── README.md
+```
 
 ---
 
