@@ -24,7 +24,7 @@ The work spans from ethical web crawlers to retrieval systems using **BM25**, **
 - Supports max outlink limits, retries, and sleep intervals
 - Stores HTML and outlink CSVs for each seed URL
 
-### **Tokenization & Stemming**  
+### **Stemming**  
 **Contributor:** Rebecca Smith  
 - Tokenizes visible text, detects language, and stores structured `.txt` files  
 - Uses **NLTK Snowball Stemmer** for multilingual stemming  
